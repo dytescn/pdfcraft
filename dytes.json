@@ -1,25 +1,28 @@
 {
-  "name": "pdfcraft",
-  "uuid": "565bf538-8e62-4559-8a54-4dc1134d5cd7",
-  "version": "0.23.1",
+  "author": "funxdata",
   "description": "PdfCraft: An open-source PDF reader and editor written from scratch in pure Rust",
+  "exports": {},
   "keywords": [
     "design_soft",
     "pdfcraft"
   ],
-  "author": "funxdata",
-  "type": "design_soft",
   "license": "MIT OR Apache-2.0",
-  "exports": {},
+  "name": "pdfcraft",
   "platform-exports": {
-    "windows": {
-      "./target/release/pdfcraft.exe": "pdfcraft.exe"
-    },
     "linux": {
       "./target/release/pdfcraft": "pdfcraft.bin"
     },
     "macos": {
       "./target/release/pdfcraft": "pdfcraft.app"
+    },
+    "windows": {
+      "./target/release/pdfcraft.exe": {
+        "file": "pdfcraft.exe",
+        "sha256": "752ea863949f4f3cfb8be4e5bf2de9e939fec0a330f2a26444252a41c5739665"
+      }
     }
-  }
+  },
+  "type": "design_soft",
+  "uuid": "565bf538-8e62-4559-8a54-4dc1134d5cd7",
+  "version": "0.23.1"
 }
