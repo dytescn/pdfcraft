@@ -18,7 +18,7 @@
     "windows": {
       "./target/release/pdfcraft.exe": {
         "file": "pdfcraft.exe",
-        "sha256": "752ea863949f4f3cfb8be4e5bf2de9e939fec0a330f2a26444252a41c5739665"
+        "sha256": "6f2d961d34dfdc081c9089a1fc4abfc600e249f06ed74f68e67b94d95cfa63ca"
       }
     }
   },
