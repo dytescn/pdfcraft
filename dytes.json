@@ -9,17 +9,20 @@
   "license": "MIT OR Apache-2.0",
   "name": "pdfcraft",
   "platform-exports": {
-    "linux": {
+    "windows_x64": {
+      "./target/release/pdfcraft.exe": "pdfcraft.exe"
+    },
+    "linux_x64": {
       "./target/release/pdfcraft": "pdfcraft.bin"
     },
-    "macos": {
+    "linux_arm64": {
+      "./target/release/pdfcraft": "pdfcraft.arm"
+    },
+    "macos_x64": {
       "./target/release/pdfcraft": "pdfcraft.app"
     },
-    "windows": {
-      "./target/release/pdfcraft.exe": {
-        "file": "pdfcraft.exe",
-        "sha256": "6f2d961d34dfdc081c9089a1fc4abfc600e249f06ed74f68e67b94d95cfa63ca"
-      }
+    "macos_arm64": {
+      "./target/release/pdfcraft": "pdfcraft.app"
     }
   },
   "type": "design_soft",
